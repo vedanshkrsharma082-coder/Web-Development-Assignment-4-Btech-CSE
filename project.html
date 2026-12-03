@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Header Section -->
+  <header id="top">
+    <div class="container nav-container">
+      <div class="logo">My Portfolio</div>
+      <nav>
+        <ul>
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="container hero-container">
+      <div class="hero-text">
+        <h1>Hi, I am</h1>
+        <h2 class="highlight-text">Full Stack Developer</h2>
+        <p>Building modern web applications with MERN stack</p>
+      </div>
+      <div class="hero-image">
+        <!-- Placeholder SVG Avatar matching the layout -->
+        <div class="avatar-circle">
+          <svg viewBox="0 0 200 200" xmlns="http://w3.org">
+            <circle cx="100" cy="100" r="100" fill="#d9e8f5"/>
+            <!-- Shoulders/Suit -->
+            <path d="M40 190 C40 145, 160 145, 160 190 Z" fill="#2c5282"/>
+            <!-- Shirt & Tie -->
+            <polygon points="85,150 115,150 100,190" fill="#ffffff"/>
+            <polygon points="96,155 104,155 102,185 98,185" fill="#e53e3e"/>
+            <!-- Neck & Face -->
+            <rect x="88" y="125" width="24" height="30" rx="10" fill="#fbd38d"/>
+            <rect x="70" y="65" width="60" height="75" rx="30" fill="#fbd38d"/>
+            <!-- Hair -->
+            <path d="M68 85 C68 45, 135 45, 132 85 C132 65, 70 65, 68 85 Z" fill="#1a202c"/>
+            <path d="M70 70 Q100 35 135 65 Q120 45 70 70 Z" fill="#1a202c"/>
+            <!-- Eyes & Smile -->
+            <circle cx="88" cy="95" r="3" fill="#1a202c"/>
+            <circle cx="112" cy="95" r="3" fill="#1a202c"/>
+            <path d="M90 112 Q100 122 110 112" stroke="#1a202c" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+          </svg>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Main Content -->
+  <main class="container">
+
+    <!-- About Me Section -->
+    <section id="about" class="section">
+      <h3>About Me</h3>
+      <p>
+        Hello! My name is John Doe and I am currently learning web development. This is my first portfolio website where I showcase my passion for creating interactive and responsive web pages. I am a student at KIIT University, pursuing a B.Tech degree, and I am deeply interested in technology and coding. I love exploring new skills every day, and I always aim to improve my knowledge in the field of web development. With a hardworking and consistent mindset, I am determined to grow as a developer and build creative projects that make a real impact.
+      </p>
+    </section>
+
+    <hr class="divider">
+
+    <!-- My Skills Section -->
+    <section id="skills" class="section">
+      <h3>My Skills</h3>
+      <div class="skills-grid">
+        <div class="skill-card">
+          <h4>HTML</h4>
+          <span>Beginner</span>
+        </div>
+        <div class="skill-card">
+          <h4>CSS</h4>
+          <span>Beginner</span>
+        </div>
+        <div class="skill-card">
+          <h4>JavaScript</h4>
+          <span>Learning</span>
+        </div>
+      </div>
+    </section>
+
+    <hr class="divider">
+
+    <!-- My Projects Section -->
+    <section id="projects" class="section">
+      <h3>My Projects</h3>
+      <div class="projects-list">
+        <div class="project-card">
+          <h4>Project 1</h4>
+          <p>A simple HTML & CSS webpage.</p>
+        </div>
+        <div class="project-card">
+          <h4>Project 2</h4>
+          <p>Another awesome mini project.</p>
+        </div>
+      </div>
+    </section>
+
+    <hr class="divider">
+
+    <!-- Contact Me Section -->
+    <section id="contact" class="section">
+      <h3>Contact Me</h3>
+      <div class="contact-box">
+        <form action="#" method="POST">
+          <div class="form-group">
+            <label for="name">Name:</label>
+            <input type="text" id="name" name="name" placeholder="Enter your name" required>
+          </div>
+          <div class="form-group">
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" placeholder="Enter your email" required>
+          </div>
+          <div class="form-group">
+            <label for="message">Message:</label>
+            <textarea id="message" name="message" rows="3" placeholder="Write your message" required></textarea>
+          </div>
+          <button type="submit" class="btn-submit">Send</button>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer Section -->
+  <footer>
+    <p>&copy; 2026 John Doe. All rights reserved.</p>
+  </footer>
+
+  <!-- Floating Back to Top Button -->
+  <a href="#top" class="back-to-top">&#8593; Back to Top</a>
+
+</body>
+
+<script type="module" src="script.js"></script>
+</html>
